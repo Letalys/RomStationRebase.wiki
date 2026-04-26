@@ -27,7 +27,7 @@ RSRebase fait le pont entre les deux, sans toucher à l'installation RomStation 
 ---
 
 <div align="center">
-  <img width="960" height="600" alt="Accueil-BiTheme" src="https://github.com/user-attachments/assets/8589976a-0374-4838-9abe-68053b048f47" />
+  <img width="960" height="555" alt="Accueil-BiTheme" src="https://github.com/user-attachments/assets/8589976a-0374-4838-9abe-68053b048f47" />
 </div>
 
 
