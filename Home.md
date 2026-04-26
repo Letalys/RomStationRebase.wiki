@@ -40,13 +40,3 @@ RSRebase fait le pont entre les deux, sans toucher à l'installation RomStation 
 
 ---
 
-## Documentation
-
-| | |
-|---|---|
-| [Installation](Installation) | Télécharger et lancer RSRebase |
-| [Utilisation](Utilisation) | Transférer ses ROMs pas à pas |
-| [Configuration](Configuration) | Paramètres et correspondances consoles |
-| [Structure de sortie](Structure-de-sortie) | L'arborescence générée par RSRebase |
-| [Dépannage](Depannage) | Problèmes courants |
-| [Changelog](Changelog) | Historique des versions |
