@@ -1,5 +1,5 @@
 
-<img width="1280" height="300" alt="banner" src="https://github.com/user-attachments/assets/69d25abc-ff38-420d-b956-e3bb426eb029" />
+<img width="1280" height="283" alt="banner" src="https://github.com/user-attachments/assets/69d25abc-ff38-420d-b956-e3bb426eb029" />
 
 
 # RomStation Rebase
