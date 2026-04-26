@@ -40,13 +40,6 @@ RSRebase fait le pont entre les deux, sans toucher à l'installation RomStation 
 
 ---
 
-## Prérequis
-
-- Windows 10 ou supérieur
-- [RomStation](https://www.romstation.fr) doit être préalablement installé et exécuté au moins une fois.
-
----
-
 ## Documentation
 
 | | |
