@@ -4,11 +4,7 @@
 
 ## Prérequis
 
-- **Windows 10 ou 11**, 64 bits
-- **[RomStation](https://www.romstation.fr) installé**, lancé au moins une fois, avec des jeux téléchargés
-- Environ **350 Mo** d'espace disque. Le runtime .NET 10 est fourni : ni .NET ni Java à installer
-
-Le détail, et ce qu'il faut selon l'usage (lecteur de carte, outils de conversion, Internet), est dans la page [Prérequis](Prérequis).
+Windows 10 ou 11 en 64 bits, et RomStation installé et exécuté une première fois : voir la page [Prérequis](Prérequis). Le runtime .NET 10 est fourni avec RSRebase, rien d'autre n'est à installer.
 
 ---
 

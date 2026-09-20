@@ -50,7 +50,7 @@ One folder per system, readable names, games extracted when the emulator cannot 
 
 | Page | Content |
 |---|---|
-| [Requirements](Requirements) | Windows, RomStation installed and launched once, disk space, and what is needed depending on what you do |
+| [Requirements](Requirements) | What is needed to run RSRebase |
 | [Installing](Installing) | Download, first launch, updates |
 | [Usage](Usage) | The library: filters, selection, game details, settings |
 | [The rebase](The-rebase) | The rebase window, its options, the games table, the result on the card |

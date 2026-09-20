@@ -50,7 +50,7 @@ Un dossier par système, des noms lisibles, des jeux extraits quand l'émulateur
 
 | Page | Contenu |
 |---|---|
-| [Prérequis](Prérequis) | Windows, RomStation installé et lancé une fois, espace disque, et ce qu'il faut selon l'usage |
+| [Prérequis](Prérequis) | Ce qu'il faut pour lancer RSRebase |
 | [Installation](Installation) | Téléchargement, premier lancement, mises à jour |
 | [Utilisation](Utilisation) | La bibliothèque : filtres, sélection, fiche d'un jeu, paramètres |
 | [Le rebase](Le-rebase) | La fenêtre de rebase, ses options, le tableau des jeux, le résultat sur la carte |
