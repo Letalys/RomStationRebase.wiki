@@ -23,8 +23,6 @@ snes/images/Secret of Mana-image.png
 snes/gamelist.xml
 ```
 
-Un dossier par système, des noms lisibles, des jeux extraits quand l'émulateur ne lit pas les archives, des jaquettes et un fichier de métadonnées là où la cible les cherche. RSRebase fait ce travail pour les jeux cochés, selon la cible choisie.
-
 ---
 
 <div align="center">
@@ -33,33 +31,35 @@ Un dossier par système, des noms lisibles, des jeux extraits quand l'émulateur
 
 ## Ce que fait RSRebase
 
-- Parcourir la bibliothèque RomStation par console, titre ou lettre, et cocher les jeux à copier
+- Parcourir la bibliothèque RomStation et cocher les jeux à copier
 - Copier vers la destination en suivant une **architecture cible préconfigurée** : noms de dossiers, extraction, playlists M3U, jaquettes et métadonnées
 - Convertir les fichiers pendant la copie avec un **outil externe** (GDI vers CHD avec chdman, par exemple)
-- Enregistrer une **présélection** : les jeux cochés et tous les paramètres du rebase dans un fichier `.rsrgp`
+- Enregistrer une **présélection** : les jeux cochés et les paramètres du rebase dans un fichier `.rsrgp`
 - Garder un **journal détaillé** de chaque rebase
 
-> RSRebase copie les jeux, leurs jaquettes et leurs métadonnées. Il **ne transfère pas les sauvegardes** faites dans RomStation, et ne copie ni BIOS ni émulateur : voir [Limites](Limites).
+> RSRebase **ne transfère pas les sauvegardes** faites dans RomStation, et ne copie ni BIOS ni émulateur : voir [Limites](Limites).
 
 ## À propos de la version 1.3.0
 
-- Elle a été co-écrite avec une IA : [Claude Code](https://claude.com/claude-code), modèle Claude Fable 5.1 d'Anthropic. 
+- Elle a été co-écrite avec une IA : [Claude Code](https://claude.com/claude-code), modèle Claude Fable 5.1 d'Anthropic
 - Les tests sur console ont été faits sur une **Anbernic RG353V sous dArkOS**. Les autres architectures cibles suivent la documentation de chaque système
 
 ## Pages du wiki
 
 | Page | Contenu |
 |---|---|
+| [Fonctionnalités](Fonctionnalités) | Ce que fait RSRebase |
 | [Prérequis](Prérequis) | Ce qu'il faut pour lancer RSRebase |
 | [Installation](Installation) | Téléchargement, premier lancement, mises à jour |
 | [Utilisation](Utilisation) | La bibliothèque : filtres, sélection, fiche d'un jeu, paramètres |
-| [Le rebase](Le-rebase) | La fenêtre de rebase, ses options, le tableau des jeux, le résultat sur la carte |
-| [Architectures cibles](Architectures-cibles) | Les huit architectures par défaut, l'éditeur, les règles par système |
-| [Outils externes](Outils-externes) | Convertir pendant la copie : chdman, DolphinTool, maxcso, ou son propre outil |
+| [Le rebase](Le-rebase) | La fenêtre de rebase, ses options, le tableau des jeux |
+| [Architectures cibles](Architectures-cibles) | Les architectures par défaut, l'éditeur, les règles par système |
+| [Outils externes](Outils-externes) | Convertir pendant la copie : chdman, DolphinTool, maxcso |
 | [Présélections](Présélections) | Les fichiers `.rsrgp` : enregistrer, rouvrir, associer à RSRebase |
 | [Journal du rebase](Journal-du-rebase) | Le fichier journal et sa fenêtre de suivi |
-| [Limites](Limites) | Ce que RSRebase ne fait pas : sauvegardes de jeu, BIOS, suppression, formats d'archive |
-| [Dépannage](Dépannage) | Les situations les plus courantes et leur solution |
-| [Codes d'erreur](Codes-erreur) | Ce que veut dire chaque code `RSR-nnnn`, et quoi faire |
+| [Limites](Limites) | Ce que RSRebase ne fait pas |
+| [Dépannage](Dépannage) | Les situations courantes et leur solution |
+| [Codes d'erreur](Codes-erreur) | La signification de chaque code `RSR-nnnn` |
+| [Architecture technique](Architecture-technique) | Les technologies utilisées |
 
 ---

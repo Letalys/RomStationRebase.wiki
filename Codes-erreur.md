@@ -12,7 +12,7 @@ Espace disque insuffisant sur le support cible. [RSR-3004]
   <img alt="Un message d'erreur et son code" src="images/11-code-erreur.png" />
 </div>
 
-Le code se retrouve dans la colonne **Erreur** de la fenêtre de rebase, dans les dialogues et dans le [journal du rebase](Journal-du-rebase). Un code garde le même sens d'une version à l'autre. Le citer dans une [issue](https://github.com/Letalys/RomStationRebase/issues) suffit à situer le problème.
+Le code se retrouve dans la colonne **Erreur** de la fenêtre de rebase, dans les dialogues et dans le [journal du rebase](Journal-du-rebase). Un code garde le même sens d'une version à l'autre. Le citer dans une [issue](https://github.com/Letalys/RomStationRebase/issues/new/choose) suffit à situer le problème.
 
 Le premier chiffre donne la famille :
 

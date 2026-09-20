@@ -2,7 +2,7 @@
 
 # Target architectures
 
-A **preconfigured target architecture** describes a target: the folder name of each system, what its emulator can read, where covers go and which metadata file it expects. You pick it in the rebase window, and RSRebase arranges the games accordingly.
+A **preconfigured target architecture** describes a target: the folder of each system, what its emulator reads, where covers go and the metadata file. You pick it in the [rebase](The-rebase) window.
 
 ---
 
@@ -15,13 +15,13 @@ A **preconfigured target architecture** describes a target: the folder name of e
 | **Batocera / Knulli** | Batocera, Knulli and derivatives | `gamelist.xml` in each system folder | `images\<game>-image.png` |
 | **EmulationStation / RetroPie** | Original EmulationStation and RetroPie | `gamelist.xml` in each system folder | `images\<game>-image.png` |
 | **ES-DE** | ES-DE on PC or Android | `ES-DE\gamelists\<system>\gamelist.xml` | `ES-DE\downloaded_media\<system>\covers` |
-| **Cocoon (Android)** | Cocoon frontend | ES-DE layout, which Cocoon can import | ES-DE layout |
+| **Cocoon (Android)** | Cocoon frontend | ES-DE layout | ES-DE layout |
 | **Onion / Miyoo Mini** | Onion OS on Miyoo Mini and Mini Plus | `miyoogamelist.xml` | `Imgs`, 250 × 360 |
 | **Anbernic OS stock** | Stock firmware of the RG35XX and RG40XX | None | `Imgs`, 300 × 300 |
 
-The ArkOS / dArkOS architecture was validated on an Anbernic RG353V running dArkOS. The others follow each target's documentation and were not all tried on a device: a report through an [issue](https://github.com/Letalys/RomStationRebase/issues/new/choose) is welcome.
+Only the ArkOS / dArkOS architecture was validated on a device, see [Limitations](Limitations). A report through an [issue](https://github.com/Letalys/RomStationRebase/issues/new/choose) is welcome.
 
-> **ES-DE and Cocoon**: ES-DE ignores a `gamelist.xml` placed among the games. RSRebase therefore writes metadata and covers to an `ES-DE` folder at the root of the destination. That folder has to be merged with the `ES-DE` folder of the device.
+> **ES-DE and Cocoon**: metadata and covers are written to an `ES-DE` folder at the root of the destination, to be merged with the `ES-DE` folder of the device.
 
 ---
 
@@ -33,36 +33,30 @@ The ArkOS / dArkOS architecture was validated on an Anbernic RG353V running dArk
 
 The editor opens with **Manage architectures…** in the rebase window, or with **Edit preconfigured architectures…** in the Settings.
 
-The left list holds every architecture. A default architecture can be edited like the others. A **Custom** badge marks the ones you created, a dot those with unsaved changes.
+A default architecture can be edited like the others. A **Custom** badge marks the ones you created, a dot those with unsaved changes.
 
-| Button | Effect |
-|---|---|
-| **Add** | Creates an empty architecture |
-| **Duplicate** | Copies the displayed architecture, to start from a base close to your target |
-| **Delete** | Deletes the architecture and its file, default architectures included |
-| **Restore default architectures** | Puts the eight default architectures back to their original state. Custom architectures are left alone |
-| **Open architectures folder** | Opens `%LOCALAPPDATA%\RomStationRebase\architectures` |
-| **Save** | Writes every modified architecture |
+- **Duplicate** copies the displayed architecture
+- **Delete** removes the architecture and its file, default architectures included
+- **Restore default architectures** puts the eight default architectures back to their original state. Custom architectures are left alone
+- **Save** writes every modified architecture
 
 ### General
 
 **Label** and **Description** appear in the rebase window. The **Identifier** names the file of the architecture.
 
-**Hidden folder for multi-file games**: EmulationStation lists every file whose extension it knows. A three-disc game therefore shows up four times (the M3U and its three discs), and a game extracted as CUE and BIN shows up as a folder to open. With this option, the files of the game go to a folder whose name starts with a dot, which EmulationStation ignores, and an M3U at the root of the system launches the game: one entry per game.
+**Hidden folder for multi-file games**: the files of the game go to a folder whose name starts with a dot, which EmulationStation ignores, and an M3U at the root of the system launches the game. EmulationStation then lists a single entry per game.
 
 - The option only acts on the systems marked **M3U**
-- It is enabled for ArkOS / dArkOS, where it was checked, disc swapping included
-- ES-DE shows hidden files by default: the option is useless there, and Cocoon reuses the ES-DE layout
+- It is enabled for ArkOS / dArkOS, where it was checked
 - On the target, the EmulationStation option that shows hidden files must stay off
+- It is useless for ES-DE, which shows hidden files by default, and for Cocoon, which reuses the ES-DE layout
 
 ### Covers
 
-| Field | Role |
-|---|---|
-| **Copy covers by default** | Starting value of the switch in the rebase window |
-| **Folder** | Covers folder, relative to the system folder. If it contains the `{system}` marker, it starts from the root of the destination: `ES-DE/downloaded_media/{system}/covers` |
-| **Suffix** | Added to the name of the game: `-image` gives `Alundra-image.png` |
-| **Max width**, **Max height** | Maximum size in pixels. `0` keeps the original size |
+- **Copy covers by default**: starting value of the switch in the rebase window
+- **Folder**: relative to the system folder. If it contains the `{system}` marker, it starts from the root of the destination: `ES-DE/downloaded_media/{system}/covers`
+- **Suffix**: added to the name of the game, `-image` gives `Alundra-image.png`
+- **Max width**, **Max height**: maximum size in pixels. `0` keeps the original size
 
 ### Metadata
 
@@ -73,30 +67,27 @@ The left list holds every architecture. A default architecture can be edited lik
 | Onion / Spruce (`miyoogamelist.xml`) | In each system folder | Onion, Spruce |
 | Pegasus (`metadata.pegasus.txt`) | In each system folder | Pegasus |
 | Logiqx (`.dat`) | In each system folder | Daijisho, ROM managers |
-| None | Nothing | |
 
 **Generated by default** is the starting value of the switch in the rebase window.
 
 ### Systems
 
-One row per RomStation system the target can receive. **A system missing from the table is skipped during the rebase.**
+**A system missing from the table is skipped during the rebase.**
 
 <div align="center">
   <img alt="Systems table sorted by name" src="images/en/03b-architectures-tri.png" />
 </div>
 
-In this screenshot, the Dreamcast row was given a conversion to CHD. No default architecture turns one on: it is chosen here, system by system, or game by game in the rebase window.
+In this screenshot, a conversion to CHD was added to the Dreamcast row. No default architecture turns one on.
 
 | Column | Role |
 |---|---|
-| **RomStation system** | The system, with its icon. The list only offers the systems not set up yet. A click on the header sorts by name, a second click reverses the order, a third one returns to the file order |
+| **RomStation system** | The list only offers the systems not set up yet. A click on the header sorts by name, a second click reverses the order, a third one returns to the file order |
 | **Target folder** | The folder name on the destination: `psx`, `snes`, `PS`… |
 | **Keep name** | Romset: the archive keeps its name, is never extracted and gets no M3U. Turn it on for arcade, Neo-Geo, Naomi, Atomiswave |
 | **M3U** | The emulator of the target reads playlists: the discs of a game are gathered in a `.m3u` |
 | **Extract** | The emulator of the target cannot read the archives of this system: the game is extracted |
 | **Conversion** | The [external tool](External-tools) that converts the games of this system, or *None* |
-
-**Add a system** creates a row. The button at the end of a row removes it.
 
 > An M3U cannot point to zip files. A system marked **M3U** must also be marked **Extract**, or converted.
 
@@ -104,76 +95,34 @@ In this screenshot, the Dreamcast row was given a conversion to CHD. No default 
 
 ## Creating your own architecture
 
-1. Open the editor and select the architecture closest to your target
+1. In the editor, select the architecture closest to your target
 2. **Duplicate**, then give it a label
 3. Adjust the target folders, remove the systems you do not need, set covers and metadata
 4. **Save**
 
-The architecture shows up right away in the rebase window. This also serves to reorganize a library by your own conventions, to a NAS or a backup disk.
+The architecture shows up right away in the rebase window.
 
 ---
 
 ## The files
 
-Every architecture lives in `%LOCALAPPDATA%\RomStationRebase\architectures\`:
+**Open architectures folder** opens `%LOCALAPPDATA%\RomStationRebase\architectures`:
 
-| File | Role |
-|---|---|
-| `index.json` | The list of architectures and their general settings |
-| `<identifier>.json` | The systems table of one architecture |
+- `index.json`: the list of architectures and their general settings
+- `<identifier>.json`: the systems table of one architecture
 
-The editor is enough to set everything. For those who prefer a text editor, a row of the systems table looks like this:
+A row of the systems table looks like this:
 
 ```json
 { "romStationSystem": "Dreamcast", "targetFolder": "dreamcast", "m3u": true, "extract": true, "transform": "chdman_createcd_default" }
 ```
 
-| Field | Role |
-|---|---|
-| `romStationSystem` | Exact name of the system in RomStation |
-| `targetFolder` | Folder on the destination |
-| `keepFileName` | Romset: original name kept |
-| `m3u` | Playlists read by the emulator |
-| `extract` | Archives to extract |
-| `transform` | Identifier of the external conversion tool |
+`romStationSystem` is the exact name of the system in RomStation. `keepFileName`, `m3u`, `extract` and `transform` match the **Keep name**, **M3U**, **Extract** and **Conversion** columns. `transform` holds the identifier of the external tool.
 
 ---
 
 ## RomStation system names
 
-| RomStation system | Examples of target folders |
-|---|---|
-| `Playstation` | `psx`, `PS` |
-| `Playstation 2` | `ps2` |
-| `Playstation 3` | `ps3` |
-| `PSP` | `psp`, `PSP` |
-| `Nintendo DS` | `nds`, `NDS` |
-| `Nintendo 3DS` | `3ds`, `n3ds` |
-| `Nintendo 64` | `n64`, `N64` |
-| `GameBoy` | `gb`, `GB` |
-| `GameBoy Color` | `gbc`, `GBC` |
-| `GameBoy Advance` | `gba`, `GBA` |
-| `GameCube` | `gc`, `gamecube` |
-| `Wii` | `wii` |
-| `Wii U` | `wiiu` |
-| `NES` | `nes`, `FC` |
-| `Super Nintendo` | `snes`, `SFC` |
-| `Megadrive` | `megadrive`, `genesis`, `MD` |
-| `Mega-CD` | `segacd` |
-| `Saturn` | `saturn` |
-| `32X` | `sega32x` |
-| `Game Gear` | `gamegear`, `GG` |
-| `Master System` | `mastersystem`, `MS` |
-| `Neo-Geo` | `neogeo`, `NEOGEO` |
-| `Neo-Geo CD` | `neogeocd` |
-| `Arcade` | `arcade`, `fbneo`, `mame` |
-| `Dreamcast` | `dreamcast`, `DC` |
-| `PC Engine` | `pcengine`, `tg16` |
-| `PC Engine CD` | `pcenginecd`, `tg-cd` |
-| `Nintendo Switch` | `switch` |
-| `DOS` | `dos` |
-| `Windows` | `windows` |
-| `Naomi` | `naomi` |
-| `Atomiswave` | `atomiswave` |
-| `Model 2` | `model2` |
-| `Model 3` | `model3` |
+Exact names, to use in `romStationSystem`:
+
+`Playstation`, `Playstation 2`, `Playstation 3`, `PSP`, `Nintendo DS`, `Nintendo 3DS`, `Nintendo 64`, `GameBoy`, `GameBoy Color`, `GameBoy Advance`, `GameCube`, `Wii`, `Wii U`, `NES`, `Super Nintendo`, `Megadrive`, `Mega-CD`, `Saturn`, `32X`, `Game Gear`, `Master System`, `Neo-Geo`, `Neo-Geo CD`, `Arcade`, `Dreamcast`, `PC Engine`, `PC Engine CD`, `Nintendo Switch`, `DOS`, `Windows`, `Naomi`, `Atomiswave`, `Model 2`, `Model 3`

@@ -3,6 +3,7 @@
 **Français**
 
 - [Accueil](Home)
+- [Fonctionnalités](Fonctionnalités)
 - [Prérequis](Prérequis)
 - [Installation](Installation)
 - [Utilisation](Utilisation)
@@ -14,10 +15,12 @@
 - [Limites](Limites)
 - [Dépannage](Dépannage)
 - [Codes d'erreur](Codes-erreur)
+- [Architecture technique](Architecture-technique)
 
 **English**
 
 - [Home](Home-English)
+- [Features](Features)
 - [Requirements](Requirements)
 - [Installing](Installing)
 - [Usage](Usage)
@@ -29,6 +32,7 @@
 - [Limitations](Limitations)
 - [Troubleshooting](Troubleshooting)
 - [Error codes](Error-codes)
+- [Technical architecture](Technical-architecture)
 
 ---
 

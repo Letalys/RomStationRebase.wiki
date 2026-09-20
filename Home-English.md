@@ -23,8 +23,6 @@ snes/images/Secret of Mana-image.png
 snes/gamelist.xml
 ```
 
-One folder per system, readable names, games extracted when the emulator cannot read archives, covers and a metadata file where the target looks for them. RSRebase does that work for the checked games, according to the chosen target.
-
 ---
 
 <div align="center">
@@ -33,33 +31,35 @@ One folder per system, readable names, games extracted when the emulator cannot 
 
 ## What RSRebase does
 
-- Browse the RomStation library by console, title or letter, and check the games to copy
+- Browse the RomStation library and check the games to copy
 - Copy to the destination following a **preconfigured target architecture**: folder names, extraction, M3U playlists, covers and metadata
 - Convert files during the copy with an **external tool** (GDI to CHD with chdman, for example)
-- Save a **preset**: the checked games and every rebase setting in a `.rsrgp` file
+- Save a **preset**: the checked games and the rebase settings in a `.rsrgp` file
 - Keep a **detailed log** of every rebase
 
-> RSRebase copies games, their covers and their metadata. It **does not transfer the saves** made in RomStation, and copies neither BIOS files nor emulators: see [Limitations](Limitations).
+> RSRebase **does not transfer the saves** made in RomStation, and copies neither BIOS files nor emulators: see [Limitations](Limitations).
 
 ## About version 1.3.0
 
-- It was co-written with an AI: [Claude Code](https://claude.com/claude-code), Anthropic's Claude Fable 5.1 model. Letalys defined the needs, made every call and validated the result
+- It was co-written with an AI: [Claude Code](https://claude.com/claude-code), Anthropic's Claude Fable 5.1 model
 - Device testing was done on an **Anbernic RG353V running dArkOS**. The other target architectures follow each system's documentation
 
 ## Wiki pages
 
 | Page | Content |
 |---|---|
+| [Features](Features) | What RSRebase does |
 | [Requirements](Requirements) | What is needed to run RSRebase |
 | [Installing](Installing) | Download, first launch, updates |
 | [Usage](Usage) | The library: filters, selection, game details, settings |
-| [The rebase](The-rebase) | The rebase window, its options, the games table, the result on the card |
-| [Target architectures](Target-architectures) | The eight default architectures, the editor, the rules per system |
-| [External tools](External-tools) | Converting during the copy: chdman, DolphinTool, maxcso, or your own tool |
+| [The rebase](The-rebase) | The rebase window, its options, the games table |
+| [Target architectures](Target-architectures) | The default architectures, the editor, the rules per system |
+| [External tools](External-tools) | Converting during the copy: chdman, DolphinTool, maxcso |
 | [Presets](Presets) | `.rsrgp` files: saving, reopening, associating them with RSRebase |
 | [Rebase log](Rebase-log) | The log file and its viewer window |
-| [Limitations](Limitations) | What RSRebase does not do: game saves, BIOS files, deletion, archive formats |
-| [Troubleshooting](Troubleshooting) | The most common situations and how to solve them |
-| [Error codes](Error-codes) | What each `RSR-nnnn` code means, and what to do |
+| [Limitations](Limitations) | What RSRebase does not do |
+| [Troubleshooting](Troubleshooting) | Common situations and how to solve them |
+| [Error codes](Error-codes) | What each `RSR-nnnn` code means |
+| [Technical architecture](Technical-architecture) | The technologies used |
 
 ---
