@@ -1,139 +1,99 @@
+**Français · [English](Usage)**
+
 # Utilisation
 
-## L'interface principale
+## La bibliothèque
 
 <div align="center">
-  
-<img width="1231" height="392" alt="IHM-Double-Listetmosaic" src="https://github.com/user-attachments/assets/7b73e33a-8498-408c-be75-0ccde1b8f684" />
-
+  <img alt="Bibliothèque" src="images/01-bibliotheque.png" />
 </div>
 
+La fenêtre principale se compose de quatre zones :
 
+- **En haut** : la zone **Présélection**, puis les boutons **Sync RomStation DB**, **Tout sélectionner**, **Tout désélectionner**, **Rebase vers…** et **Paramètres**
+- **À gauche** : la liste des systèmes de la bibliothèque RomStation, avec le nombre de jeux de chacun
+- **Au centre** : les jeux, en mosaïque de jaquettes ou en liste détaillée
+- **À droite** : l'abécédaire, pour sauter à une lettre
 
-L'interface se compose de trois zones :
+<div align="center">
+  <img alt="Bibliothèque en liste" src="images/01b-bibliotheque-liste.png" />
+</div>
 
-- **Panneau gauche** — liste des systèmes disponibles dans la bibliothèque RomStation, avec le nombre de jeux par console
-- **Zone centrale** — liste des jeux, affichable en mode mosaïque ou en liste détaillée
-- **Barre latérale droite** — navigation alphabétique rapide
-
-En haut de la fenêtre, la barre d'outils donne accès aux actions principales : synchronisation, sélection globale, rebase et paramètres.
-
-En bas de la fenêtre, une barre de statut indique le nombre de jeux sélectionnés et la date de la dernière synchronisation avec la base RomStation.
+La barre de statut, en bas, rappelle le nombre de jeux sélectionnés et la date de la dernière synchronisation. Quand une nouvelle version existe, un lien **Mise à jour disponible** y apparaît : voir [Mises à jour de RSRebase](Installation#mises-à-jour-de-rsrebase).
 
 ---
 
 ## Synchroniser la bibliothèque
 
-RSRebase maintient une copie locale de la base de données RomStation. Cette copie est mise à jour automatiquement au démarrage si la base a été modifiée (nouveaux jeux téléchargés dans RomStation, par exemple).
+RSRebase travaille sur une copie de la base de données de RomStation, refaite à chaque démarrage. Le bouton **Sync RomStation DB** la refait sans relancer l'application, par exemple après avoir téléchargé des jeux dans RomStation.
 
-Il est également possible de forcer une synchronisation manuellement via le bouton **Sync RomStation DB** en haut de la fenêtre.
-
-> Si RomStation est ouvert au moment de la synchronisation, un avertissement s'affiche. Il est conseillé de fermer RomStation avant de lancer une synchronisation manuelle.
+> RomStation doit être fermé pendant la synchronisation : sa base n'accepte qu'une connexion à la fois. RSRebase le rappelle et demande confirmation.
 
 ---
 
-## Parcourir et filtrer les jeux
+## Parcourir et filtrer
 
-**Par système** : cliquer sur un système dans le panneau gauche pour afficher uniquement les jeux de cette console. Cocher ou décocher plusieurs systèmes pour affiner l'affichage.
+**Par système** : cocher ou décocher un système dans la liste de gauche l'affiche ou le masque. **Afficher les consoles vides**, en haut de la liste, montre aussi les systèmes sans jeu.
 
-**Par titre** : utiliser le champ de recherche en haut de la zone centrale.
+**Par titre** : le champ **Rechercher un jeu…**.
 
-**Par lettre** : utiliser l'abécédaire sur la droite pour naviguer rapidement vers une lettre.
+**Par lettre** : l'abécédaire de droite.
 
-**Tri** : le menu déroulant **Trier** permet de classer les jeux par titre ou par système.
+**Tri** : le menu **Trier** classe par titre ou par système.
 
-**Mode d'affichage** : les deux icônes en haut à droite permettent de basculer entre la vue mosaïque (jaquettes) et la vue liste détaillée.
+**Affichage** : les deux icônes en haut à droite basculent entre mosaïque et liste. En mosaïque, le menu **Taille** propose Normal et Grand.
 
-**Taille des vignettes** : en vue mosaïque, le menu **Taille** permet de choisir entre Normal et Grand.
+**Problèmes uniquement** : ce bouton n'apparaît que si la bibliothèque contient des jeux sans jaquette ou dont le fichier manque. Il n'affiche qu'eux.
 
 ---
 
-## Détail d'un jeu
+## Fiche d'un jeu
 
 <div align="center">
- 
+
 <img width="822" height="694" alt="Gamedetails-view" src="https://github.com/user-attachments/assets/78d9b9ff-a590-4196-b85a-acfef64c7e48" />
 
 </div>
 
-La fiche détail d'un jeu est accessible de deux façons :
+La fiche s'ouvre par un **double-clic** sur un jeu, ou par l'**icône œil** qui apparaît au survol.
 
-- **Double-clic** sur un jeu, en vue liste ou en vue mosaïque
-- **Clic sur l'icône œil** qui apparaît au survol d'une vignette ou d'une ligne
-
-La fiche affiche la jaquette, les métadonnées du jeu (système, année, développeur, éditeur, genres, langues disponibles) ainsi que la description issue de la base RomStation.
-
-
-Depuis la fiche de détail, vous pouvez 
-- Accéder directement à la fiche sur Romstation
-- Ouvrir l'emplacement du jeu depuis les dossiers Romstation.
+Elle montre la jaquette, le système, l'année, le développeur, l'éditeur, le nombre de joueurs, les genres, les langues et la description de RomStation. Deux boutons ouvrent la page du jeu sur le site RomStation et son dossier dans l'Explorateur.
 
 ---
 
 ## Sélectionner les jeux
 
-Cocher la case à gauche de chaque jeu à inclure dans le rebase.
+Cocher la case d'un jeu l'ajoute au prochain rebase.
 
-En bas du panneau gauche, les liens **Tout cocher** et **Tout décocher** agissent sur les jeux actuellement affichés (selon les filtres actifs).
+- **Tout cocher** et **Tout décocher**, en bas de la liste des systèmes, agissent sur les jeux affichés
+- **Tout sélectionner** et **Tout désélectionner**, en haut, agissent sur toute la bibliothèque
 
-Les boutons **Tout sélectionner** et **Tout désélectionner** en haut de la fenêtre agissent sur l'ensemble de la bibliothèque, tous filtres confondus.
+**Masquer un système ne décoche pas ses jeux.** Les filtres changent l'affichage, pas la sélection. Pour que rien ne soit caché :
 
-Le nombre de jeux sélectionnés est affiché en temps réel dans la barre de statut en bas de la fenêtre.
+- Le badge **N jeux sélectionnés**, à côté de « Tous les jeux », compte tous les jeux cochés, y compris ceux que les filtres masquent. Sa croix vide toute la sélection
+- Chaque système de la liste affiche son propre nombre de jeux cochés
+
+Pour retrouver une sélection d'une fois sur l'autre, voir les [présélections](Présélections).
 
 ---
 
-## Rebase
+## Lancer un rebase
 
-Cliquer sur **Rebase vers…** pour ouvrir la fenêtre de rebase.
+**Rebase vers…** ouvre la fenêtre de rebase avec les jeux cochés. La suite est décrite dans [Le rebase](Le-rebase).
+
+---
+
+## Paramètres
 
 <div align="center">
-  
-<img width="960" height="630" alt="rebase-mainscreen" src="https://github.com/user-attachments/assets/d9126759-b2cc-4059-9811-f3b252951595" />
-
+  <img alt="Paramètres" src="images/05-parametres.png" />
 </div>
 
-### Destination
-
-Sélectionner le dossier ou la carte SD de destination via le champ **Destination** ou le bouton **Parcourir…**.
-
-### Architecture cible
-
-Le menu **Architecture cible** détermine la structure de dossiers générée. Choisir le profil correspondant au frontend ou à l'appareil cible (RetroArch / Lakka / ArkOS, etc.).
-
-### Options de copie
-
-| Paramètre | Description |
+| Section | Contenu |
 |---|---|
-| **M3U** | Active la génération de fichiers M3U pour les jeux multi-disques |
-| **Si le fichier existe** | Comportement en cas de doublon : **Ignorer** (défaut) ou **Écraser** |
-| **Copies concurrentes** | Nombre de fichiers copiés simultanément |
-| **Tentatives** | Nombre de tentatives en cas d'échec de copie |
-| **Délai entre tentatives** | Temps d'attente en secondes entre chaque tentative |
-
-### Suivi de la progression
-
-La liste affiche les jeux sélectionnés avec leur statut, mis à jour en temps réel pendant la copie :
-
-| Statut | Signification |
-|---|---|
-| Prêt | En attente de traitement |
-| En cours | Copie en cours |
-| Terminé | Copie réussie |
-| Existant | Fichier déjà présent à destination (selon la politique choisie) |
-| Échec | Erreur lors de la copie — détail dans la colonne Erreur |
-
-<div align="center">
-<img width="960" height="629" alt="Rebase-end" src="https://github.com/user-attachments/assets/10bfccb3-919c-472b-afc5-fa6dfb147792" />
-</div>
-
-### À la fin du rebase
-
-- **Ouvrir le dossier** — ouvre le dossier de destination dans l'explorateur Windows
-- **Exporter le journal** — sauvegarde le journal des opérations dans un fichier texte
-
-<div align="center">
-<img width="800" height="391" alt="Rebase-ArboResult01" src="https://github.com/user-attachments/assets/d614f685-e891-4be9-853d-392006a69727" />
-<img width="800" height="391" alt="Rebase-ArboResult02" src="https://github.com/user-attachments/assets/15799586-3e31-4a39-a396-1aa055e28c54" />
-</div>
-
-
+| **Général** | Langue de l'interface : automatique, français ou anglais. Un changement de langue demande de redémarrer l'application |
+| **Affichage** | Thème clair ou sombre, appliqué tout de suite |
+| **Emplacements** | Ouvrir le dossier d'installation, le dossier de données de RSRebase, le dossier de RomStation |
+| **Architectures cibles préconfigurées** | Ouvrir l'[éditeur d'architectures](Architectures-cibles) et la fenêtre des [outils externes](Outils-externes) |
+| **Présélections** | Associer les fichiers `.rsrgp` à RSRebase, voir [Présélections](Présélections) |
+| **À propos** | Dépôt GitHub, wiki, vérification des mises à jour. La version installée et l'état des mises à jour sont dans le pied de la fenêtre, toujours visible |
